@@ -8,7 +8,6 @@ window-rule {
 // Must come after the generic rule: later rules override earlier ones.
 window-rule {
     match app-id="^jetbrains-phpstorm$" title="^Commit Changes$"
-    open-floating true
-    default-column-width { proportion 0.95; }
-    default-window-height { proportion 0.95; }
+    open-floating false
+    open-fullscreen true
 }

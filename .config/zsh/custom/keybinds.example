@@ -1,0 +1,4 @@
+# Machine-specific key bindings (not versioned).
+# Copy to `custom/keybinds.zsh` and uncomment or add what this machine needs:
+# bindkey '^[[1;5C' forward-word   # Ctrl+Right
+# bindkey '^[[1;5D' backward-word  # Ctrl+Left

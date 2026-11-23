@@ -1,0 +1,4 @@
+# Machine-specific shell options (not versioned).
+# Copy to `custom/options.zsh` and uncomment or add what this machine needs:
+# setopt autocd
+# HISTSIZE=50000 SAVEHIST=50000

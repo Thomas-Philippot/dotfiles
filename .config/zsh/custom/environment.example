@@ -1,0 +1,4 @@
+# Machine-specific environment variables and PATH (not versioned).
+# Copy to `custom/environment.zsh` and uncomment or add what this machine needs:
+# export PATH="$HOME/go/bin:$PATH"
+# export BROWSER="firefox"

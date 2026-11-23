@@ -1,15 +1,17 @@
-# File system
-if command -v eza &> /dev/null; then
-  alias ls='eza -lh --group-directories-first --icons=auto'
-  alias lsa='ls -a'
-  alias lt='eza --tree --level=2 --long --icons --git'
-  alias lta='lt -a'
-fi
+ZSH_CONFIG_DIR=${0:a:h}
 
-if command -v fzf &> /dev/null; then
-  source ~/.config/fzf/themes/noctalia.sh
-fi
+# Defaults (do not edit)
+source $ZSH_CONFIG_DIR/default/environment.zsh
+source $ZSH_CONFIG_DIR/default/options.zsh
+source $ZSH_CONFIG_DIR/default/completions.zsh
+source $ZSH_CONFIG_DIR/default/tools.zsh
+source $ZSH_CONFIG_DIR/default/keybinds.zsh
+source $ZSH_CONFIG_DIR/default/aliases.zsh
 
-if [[ "$TERM" == "xterm-kitty" ]]; then
-  alias ff="fzf --preview 'case \$(file --mime-type -b {}) in image/*) kitty icat --clear --transfer-mode=memory --stdin=no --place=\${FZF_PREVIEW_COLUMNS}x\${FZF_PREVIEW_LINES}@0x0 {} ;; *) bat --style=numbers --color=always {} ;; esac'"
-fi
+# Custom (machine-specific, not versioned; see custom/*.example)
+[[ -f $ZSH_CONFIG_DIR/custom/environment.zsh ]] && source $ZSH_CONFIG_DIR/custom/environment.zsh
+[[ -f $ZSH_CONFIG_DIR/custom/options.zsh ]] && source $ZSH_CONFIG_DIR/custom/options.zsh
+[[ -f $ZSH_CONFIG_DIR/custom/completions.zsh ]] && source $ZSH_CONFIG_DIR/custom/completions.zsh
+[[ -f $ZSH_CONFIG_DIR/custom/tools.zsh ]] && source $ZSH_CONFIG_DIR/custom/tools.zsh
+[[ -f $ZSH_CONFIG_DIR/custom/keybinds.zsh ]] && source $ZSH_CONFIG_DIR/custom/keybinds.zsh
+[[ -f $ZSH_CONFIG_DIR/custom/aliases.zsh ]] && source $ZSH_CONFIG_DIR/custom/aliases.zsh

@@ -1,0 +1,7 @@
+# Machine-specific aliases and functions (not versioned, see custom/aliases/).
+# Copy to `custom/aliases.zsh` and uncomment or add what this machine needs:
+# source $ZSH_CONFIG_DIR/custom/aliases/git.zsh
+# source $ZSH_CONFIG_DIR/custom/aliases/tools.zsh
+# source $ZSH_CONFIG_DIR/custom/aliases/docker.zsh
+# source $ZSH_CONFIG_DIR/custom/aliases/ywh.zsh
+# mkcd() { mkdir -p "$1" && cd "$1"; }

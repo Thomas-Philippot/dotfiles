@@ -1,0 +1,4 @@
+# Machine-specific completions (not versioned).
+# Copy to `custom/completions.zsh` and uncomment or add what this machine needs:
+# fpath=("$HOME/.local/share/zsh/site-functions" $fpath)
+# autoload -Uz _mytool && compdef _mytool mytool

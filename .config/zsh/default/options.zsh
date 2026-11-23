@@ -1,0 +1,1 @@
+# Shell options (setopt, history)
