@@ -4,7 +4,9 @@
 input {
     keyboard {
         xkb {
-            layout "fr"
+            layout "fr,us"
+            variant ",altgr-intl"
+            options "grp:alt_shift_toggle,lv3:switch"
         }
         numlock
     }

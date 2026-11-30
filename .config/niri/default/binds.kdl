@@ -1,7 +1,8 @@
 // https://niri-wm.github.io/niri/Configuration:-Key-Bindings.html
 // Shared defaults — do not edit. Add user-specific keybindings in custom/binds.kdl.
 // Built-in mouse: Mod + left drag = move, Mod + right drag = resize, Mod + middle drag = pan.
-// AZERTY: shifted binds use the unshifted keysym (Mod+Shift+ampersand, not Mod+Shift+1).
+// niri resolves binds against the active layout: workspaces are bound to both the digit (us) and the AZERTY keysym (fr).
+// Shifted binds use the unshifted keysym (Mod+Shift+ampersand in fr, Mod+Shift+1 in us).
 
 binds {
     Mod+Shift+Comma { show-hotkey-overlay; }
@@ -63,33 +64,43 @@ binds {
 
     // Workspaces 1..10: digit + AZERTY keysym, plus SHIFT to move active window
     Mod+1 { focus-workspace 1; }
+    Mod+Shift+1 { move-window-to-workspace 1; }
     Mod+ampersand { focus-workspace 1; }
     Mod+Shift+ampersand { move-window-to-workspace 1; }
     Mod+2 { focus-workspace 2; }
+    Mod+Shift+2 { move-window-to-workspace 2; }
     Mod+eacute { focus-workspace 2; }
     Mod+Shift+eacute { move-window-to-workspace 2; }
     Mod+3 { focus-workspace 3; }
+    Mod+Shift+3 { move-window-to-workspace 3; }
     Mod+quotedbl { focus-workspace 3; }
     Mod+Shift+quotedbl { move-window-to-workspace 3; }
     Mod+4 { focus-workspace 4; }
+    Mod+Shift+4 { move-window-to-workspace 4; }
     Mod+apostrophe { focus-workspace 4; }
     Mod+Shift+apostrophe { move-window-to-workspace 4; }
     Mod+5 { focus-workspace 5; }
+    Mod+Shift+5 { move-window-to-workspace 5; }
     Mod+parenleft { focus-workspace 5; }
     Mod+Shift+parenleft { move-window-to-workspace 5; }
     Mod+6 { focus-workspace 6; }
+    Mod+Shift+6 { move-window-to-workspace 6; }
     Mod+minus { focus-workspace 6; }
     Mod+Shift+minus { move-window-to-workspace 6; }
     Mod+7 { focus-workspace 7; }
+    Mod+Shift+7 { move-window-to-workspace 7; }
     Mod+egrave { focus-workspace 7; }
     Mod+Shift+egrave { move-window-to-workspace 7; }
     Mod+8 { focus-workspace 8; }
+    Mod+Shift+8 { move-window-to-workspace 8; }
     Mod+underscore { focus-workspace 8; }
     Mod+Shift+underscore { move-window-to-workspace 8; }
     Mod+9 { focus-workspace 9; }
+    Mod+Shift+9 { move-window-to-workspace 9; }
     Mod+ccedilla { focus-workspace 9; }
     Mod+Shift+ccedilla { move-window-to-workspace 9; }
     Mod+0 { focus-workspace 10; }
+    Mod+Shift+0 { move-window-to-workspace 10; }
     Mod+agrave { focus-workspace 10; }
     Mod+Shift+agrave { move-window-to-workspace 10; }
 

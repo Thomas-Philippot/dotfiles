@@ -47,6 +47,7 @@ local azerty = {
 for i = 1, 10 do
 	local digit = (i == 10) and "0" or tostring(i)
 	hl.bind(mainMod .. " + " .. digit, hl.dsp.focus({ workspace = i }))
+	hl.bind(mainMod .. " + SHIFT + " .. digit, hl.dsp.window.move({ workspace = i }))
 	hl.bind(mainMod .. " + " .. azerty[i], hl.dsp.focus({ workspace = i }))
 	hl.bind(mainMod .. " + SHIFT + " .. azerty[i], hl.dsp.window.move({ workspace = i }))
 end
