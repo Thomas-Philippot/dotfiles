@@ -9,7 +9,7 @@ binds {
 
     // Apps
     Ctrl+Alt+T hotkey-overlay-title="Terminal: kitty" { spawn "kitty"; }
-    Mod+F hotkey-overlay-title="Files: nautilus" { spawn "nautilus"; }
+    Mod+F hotkey-overlay-title="Files: luciole" { spawn "luciole"; }
     XF86Calculator { spawn "gnome-calculator"; }
 
     // Windows

@@ -3,7 +3,7 @@
 
 local mainMod = "SUPER"
 local terminal = "kitty"
-local fileMgr = "nautilus"
+local fileMgr = "luciole"
 local ipc = "noctalia msg"
 
 hl.bind("CTRL + ALT + T", hl.dsp.exec_cmd(terminal))

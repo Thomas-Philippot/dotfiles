@@ -34,7 +34,7 @@
 - [bat](https://github.com/sharkdp/bat)
 - [fzf](https://github.com/junegunn/fzf)
 - [zoxide](https://github.com/ajeetdsouza/zoxide)
-- [Nautilus](https://apps.gnome.org/Nautilus/)
+- [Luciole](https://github.com/noctalia-dev/luciole)
 - Noctalia plugins: `wallhaven`, `screen_recorder`
 
 ### Setup
