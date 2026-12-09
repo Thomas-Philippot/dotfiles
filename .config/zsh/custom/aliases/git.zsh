@@ -5,8 +5,6 @@ alias gcm='git commit -m'
 alias gcam='git commit -a -m'
 alias gcad='git commit -a --amend'
 
-# Switch to a local or remote branch picked with fzf, most recent first
-# (drop oh-my-zsh's gco alias first, it would break the function definition)
 unalias gco 2> /dev/null
 gco() {
   git rev-parse --is-inside-work-tree > /dev/null || return
@@ -18,6 +16,14 @@ gco() {
     | grep -vx HEAD \
     | awk '!seen[$0]++' \
     | fzf) || return
+
+  local worktree
+  worktree=$(git worktree list --porcelain \
+    | awk -v ref="branch refs/heads/$branch" '/^worktree /{path=substr($0, 10)} $0 == ref {print path; exit}')
+  if [[ -n $worktree && $worktree != $(git rev-parse --show-toplevel) ]]; then
+    git switch --detach "$branch"
+    return
+  fi
 
   git switch "$branch" && git pull
 }

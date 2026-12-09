@@ -16,3 +16,8 @@ dbash() {
 drestart() {
   docker compose restart "$@"
 }
+
+try-branch() {
+  gco || return
+  docker compose down && docker compose build && docker compose up -d
+}
