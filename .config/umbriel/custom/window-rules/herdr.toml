@@ -1,0 +1,5 @@
+# Herdr: open wider than the default half-screen column.
+
+[[window_rule]]
+match.app_id = "^herdr-app$"
+default_scrolling_extent = 0.65

@@ -1,0 +1,27 @@
+# Godot application window rules --
+
+[[window_rule]]
+match.app_id = '^org\.godotengine\.Editor$'
+match.is_floating = true
+default_floating_size = { width = 0.15, height = 0.1 }
+
+[[window_rule]]
+match.app_id = '^org\.godotengine\.Editor$'
+match.title = "^Créer un nouveau Node$"
+default_floating_size_px = { width = 1000, height = 750 }
+
+[[window_rule]]
+match.app_id = '^org\.godotengine\.Editor$'
+match.title = "^Éditeur de régions$"
+default_floating_size_px = { width = 1500, height = 1000 }
+
+[[window_rule]]
+match.app_id = '^org\.godotengine\.Editor$'
+match.title = "^Sélectionner une scène$"
+default_floating_size_px = { width = 550, height = 450 }
+
+[[window_rule]]
+match.app_id = '^org\.godotengine\.Editor$'
+match.title = "DEBUG"
+default_floating = true
+default_floating_size_px = { width = 1280, height = 720 }

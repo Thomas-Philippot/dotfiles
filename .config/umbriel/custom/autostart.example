@@ -1,0 +1,5 @@
+# Machine-specific autostart. Replaces the list from default/autostart.toml: keep "noctalia".
+# https://docs.noctalia.dev/umbriel/configuration/#general
+
+# [general]
+# autostart = ["noctalia", "some-program"]

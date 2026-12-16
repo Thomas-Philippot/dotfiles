@@ -1,0 +1,18 @@
+# Machine-specific window rules. Paths are relative to this file.
+# https://docs.noctalia.dev/umbriel/window-rules/
+
+# Uncomment the ones you want on this machine:
+[include]
+files = [
+  # "window-rules/element.toml",
+  # "window-rules/godot.toml",
+  # "window-rules/herdr.toml",
+  # "window-rules/keepassxc.toml",
+  # "window-rules/phpstorm.toml",
+  # "window-rules/seafile.toml",
+  # "window-rules/signal.toml",
+  # "window-rules/sone.toml",
+  # "window-rules/telegram.toml",
+  # "window-rules/zen.toml",
+  # "window-rules/zoom.toml",
+]

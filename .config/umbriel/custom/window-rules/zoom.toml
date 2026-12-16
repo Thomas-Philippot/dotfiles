@@ -1,0 +1,10 @@
+# Zoom application window rules --
+
+[[window_rule]]
+match.app_id = "^(zoom|Zoom|Zoom Workplace)$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^(zoom|Zoom|Zoom Workplace)$"
+match.title = "^(menu window|sub menu window)$"
+default_focused = false

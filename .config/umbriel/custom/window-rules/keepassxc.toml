@@ -1,0 +1,6 @@
+# KeePassXC application window rules --
+
+[[window_rule]]
+match.app_id = '^org\.keepassxc\.KeePassXC$'
+default_floating = true
+default_floating_size_px = { width = 1000, height = 800 }

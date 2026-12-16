@@ -1,0 +1,12 @@
+# PhpStorm application window rules --
+
+[[window_rule]]
+match.app_id = "^jetbrains-phpstorm$"
+default_scrolling_extent = 0.65
+
+# Must come after the generic rule: later rules override earlier ones.
+[[window_rule]]
+match.app_id = "^jetbrains-phpstorm$"
+match.title = "^Commit Changes$"
+default_floating = false
+default_fullscreen = true

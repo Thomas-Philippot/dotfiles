@@ -1,0 +1,5 @@
+# Machine-specific input config.
+# https://docs.noctalia.dev/umbriel/input/
+
+# [input.mouse]
+# sensitivity = -0.5

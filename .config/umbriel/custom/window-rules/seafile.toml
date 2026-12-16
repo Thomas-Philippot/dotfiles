@@ -1,0 +1,10 @@
+# Seafile application window rules --
+
+[[window_rule]]
+match.app_id = '^com\.seafile\.seafile-applet$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^com\.seafile\.seafile-applet$'
+match.title = "^Navigateur de fichiers$"
+default_floating_size_px = { width = 640, height = 450 }

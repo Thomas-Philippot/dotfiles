@@ -1,0 +1,6 @@
+# Sone application window rules --
+
+[[window_rule]]
+match.app_id = '^io\.github\.lullabyX\.sone$'
+default_floating = true
+default_floating_size_px = { width = 1000, height = 800 }

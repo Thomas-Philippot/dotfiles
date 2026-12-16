@@ -1,0 +1,5 @@
+# Machine-specific environment variables.
+# https://docs.noctalia.dev/umbriel/configuration/
+
+# [environment]
+# XCURSOR_SIZE = "24"

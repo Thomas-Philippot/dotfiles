@@ -1,0 +1,6 @@
+# Machine-specific named workspaces.
+# https://docs.noctalia.dev/umbriel/workspaces-overview/
+
+# [[workspace]]
+# name = "web"
+# output = "eDP-1"

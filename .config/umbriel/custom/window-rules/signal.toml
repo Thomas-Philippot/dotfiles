@@ -1,0 +1,9 @@
+# Signal application window rules --
+# Pinned: stays visible on every workspace.
+
+[[window_rule]]
+match.app_id = "^[Ss]ignal$"
+default_floating = true
+default_pinned = true
+default_floating_size_px = { width = 425, height = 790 }
+default_position = { x = 32, y = 32, anchor = "top_right" }

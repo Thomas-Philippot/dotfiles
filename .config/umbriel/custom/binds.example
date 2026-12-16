@@ -1,0 +1,5 @@
+# Machine-specific keybinds. Overrides default/binds.toml on conflicting keys.
+# https://docs.noctalia.dev/umbriel/keybinds/
+
+# [keybinds]
+# "Mod+B" = "spawn firefox"

@@ -1,0 +1,5 @@
+# Element: open wider than the default half-screen column.
+
+[[window_rule]]
+match.app_id = "^element-desktop$"
+default_scrolling_extent = 0.65
