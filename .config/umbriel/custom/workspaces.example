@@ -3,4 +3,4 @@
 
 # [[workspace]]
 # name = "web"
-# output = "eDP-1"
+# home_output = "eDP-1"
