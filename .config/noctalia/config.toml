@@ -1,0 +1,163 @@
+[bar]
+order = [ "default", "niri" ]
+
+    [bar.default]
+    end = [ "privacy", "tray", "notifications", "group:g1", "session" ]
+    margin_ends = 0
+    radius = 0
+    radius_bottom_right = 12
+    start = [ "control-center", "cat", "bar", "media" ]
+    widget_spacing = 10
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "battery", "brightness", "volume", "bluetooth", "network" ]
+        opacity = 1.0
+        padding = 6.0
+
+    [bar.niri]
+    center = [ "widget_4", "widget" ]
+    enabled = true
+    end = [ "audio_visualizer" ]
+    margin_ends = 0
+    position = "left"
+    radius_bottom_left = 0
+    radius_top_left = 0
+    start = [ "workspaces", "status_2", "clipboard" ]
+    widget_spacing = 10
+
+[hooks]
+started = "[ -n \"$HYPRLAND_INSTANCE_SIGNATURE\" ] && g=hyprland || g=niri; noctalia msg config-set widget.control-center.glyph \"\\\"$g\\\"\""
+theme_mode_changed = "noctalia msg wallpaper-random"
+
+[notification]
+filter_order = [ "filter" ]
+history_retention_hours = 1
+max_visible = 3
+
+    [notification.filter.filter]
+    allow_permanent = false
+    allowed_urgencies = [ "critical" ]
+    bypass_dnd = false
+    enabled = true
+    match = "kitty"
+    match_content = "Claude code"
+    play_sound = false
+    save_history = false
+    show_toast = false
+
+[plugin_settings."felipeartur/ai-usagebar"]
+panel_open_near_click = true
+
+[plugin_settings."noctalia/screen_recorder"]
+video_source = "focused"
+
+[plugin_settings."tordex/system-updater"]
+enable_gearlever = false
+enable_xbps = false
+notify_on_updates = false
+
+[plugins]
+enabled = [
+    "noctalia/screen_recorder",
+    "noctalia/wallhaven",
+    "felipeartur/ai-usagebar",
+    "thepunkoff/pomodoro",
+    "dotnetrob/cat",
+    "tordex/system-updater",
+    "baizhu/paged-todo",
+    "tphilippot/git_companion"
+]
+
+    [[plugins.source]]
+    kind = "git"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    name = "community"
+
+[shell]
+app_icon_color = "tertiary"
+avatar_path = "/var/lib/AccountsService/icons/avatar.png"
+polkit_agent = true
+
+    [shell.launcher]
+    categories = false
+    category_icons_only = true
+    show_session_button = false
+    show_settings_button = false
+    width = 800
+
+    [shell.screenshot]
+    annotate = true
+    directory = "~/Pictures/screenshots"
+
+[theme]
+community_palette = "Catppuccin Mocha Blue"
+custom_palette = "catppuccin-red"
+mode = "dark"
+source = "community"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kitty", "luciole", "niri", "qt" ]
+    community_ids = [ "claude-code", "discord", "neovim", "obsidian", "zed", "fastfetch", "bat", "fzf", "herdr", "herdr-app" ]
+
+[wallpaper]
+directory_dark = "~/Pictures/backgrounds/dark"
+directory_light = "~/Pictures/backgrounds/light"
+
+[widget.audio_visualizer]
+color_2 = "secondary"
+width = 80
+
+[widget.bar]
+quota_window = "session"
+show_glyph = false
+type = "felipeartur/ai-usagebar:bar"
+
+[widget.battery]
+hide_when_plugged = true
+
+[widget.brightness]
+show_label = false
+
+[widget.cat]
+type = "dotnetrob/cat:cat"
+
+[widget.clock]
+format = "{:%A %d %B - %H:%M}"
+timezone = "Europe/Paris"
+
+[widget.control-center]
+glyph = "niri"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.network]
+show_label = false
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.status_2]
+type = "tordex/system-updater:status"
+
+[widget.tray]
+drawer = true
+
+[widget.volume]
+show_label = false
+
+[widget.widget]
+type = "tphilippot/git_companion:widget"
+
+[widget.widget_4]
+type = "thepunkoff/pomodoro:widget"
