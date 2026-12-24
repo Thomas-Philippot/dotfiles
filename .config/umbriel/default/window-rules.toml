@@ -1,0 +1,51 @@
+# https://docs.noctalia.dev/umbriel/window-rules/
+# Shared defaults — do not edit. Add user-specific window rules in custom/window-rules.toml.
+# Rules combine in order, later values override earlier ones. Floating windows open centered.
+
+[[window_rule]]
+match.app_id = '^org\.gnome\.(Calculator|Loupe)$'
+default_floating = true
+
+[[window_rule]]
+match.title = "^Imprimer l'image$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^kitty$"
+default_floating = true
+default_floating_size_px = { width = 995, height = 600 }
+
+[[window_rule]]
+match.app_id = '^org\.gnome\.Nautilus$'
+default_floating = true
+default_floating_size = { width = 0.48, height = 0.5 }
+
+[[window_rule]]
+match.title = "^(DevTools|Tous les fichiers)"
+default_floating = true
+default_floating_size = { width = 0.48, height = 0.5 }
+
+# Noctalia --
+[[window_rule]]
+match.app_id = '^dev\.noctalia\.Noctalia$'
+default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[window_rule]]
+match.app_id = '^dev\.noctalia\.UmbrielSharePicker$'
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+# Picture-in-Picture: floating, pinned on every workspace.
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_pinned = true
+default_position = { x = 20, y = 20, anchor = "bottom_right" }

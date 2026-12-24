@@ -1,0 +1,17 @@
+# https://docs.noctalia.dev/umbriel/input/
+# Shared defaults — do not edit. Add user-specific input config in custom/input.toml.
+
+[input.keyboard]
+layout = "fr,us"
+variant = ",altgr-intl"
+options = "grp:alt_shift_toggle,lv3:switch"
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+# Focus follows the pointer, but never scrolls the view to do so.
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.0

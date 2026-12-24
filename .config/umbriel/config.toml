@@ -1,0 +1,30 @@
+# ##############################################################
+# MY SUPER UMBRIEL CONFIG.
+# https://docs.noctalia.dev/umbriel/
+# Check edits with `umbriel config validate`.
+# ##############################################################
+
+[include]
+# Defaults (do not edit) --
+files = [
+  "default/environment.toml",
+  "default/autostart.toml",
+  "default/look-and-feel.toml",
+  "default/input.toml",
+  "default/binds.toml",
+  "default/window-rules.toml",
+]
+
+[include.optional]
+files = [
+  # Custom --
+  "custom/autostart.toml",
+  "custom/outputs.toml",
+  "custom/environment.toml",
+  "custom/input.toml",
+  "custom/binds.toml",
+  "custom/window-rules.toml",
+  "custom/workspaces.toml",
+  # For Noctalia Color templates,
+  "noctalia.toml",
+]

@@ -1,0 +1,9 @@
+# https://docs.noctalia.dev/umbriel/configuration/#general
+# Shared defaults — do not edit. Add user-specific autostart in custom/autostart.toml.
+
+[general]
+autostart = ["noctalia"]
+
+# https://docs.noctalia.dev/umbriel/configuration/#events
+[events]
+lid_close = "noctalia msg session lock"

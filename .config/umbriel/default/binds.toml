@@ -1,0 +1,132 @@
+# https://docs.noctalia.dev/umbriel/keybinds/ — actions: `umbriel msg --help`
+# Shared defaults — do not edit. Add user-specific keybindings in custom/binds.toml.
+# This table replaces Umbriel's built-in binds.
+# Workspaces are bound to both the digit (us) and the AZERTY keysym (fr).
+
+[keybinds]
+"Mod+Shift+Comma" = { action = "cheatsheet-toggle", repeat = false }
+
+# Apps
+"Ctrl+Alt+T" = { action = "spawn kitty", repeat = false }
+"Mod+F" = { action = "spawn luciole", repeat = false }
+"XF86Calculator" = { action = "spawn gnome-calculator", repeat = false }
+
+# Windows
+"Mod+C" = { action = "window-close", repeat = false }
+"Mod+M" = { action = "session-quit", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+
+# Columns
+"Mod+U" = "window-consume-left"
+"Mod+Shift+U" = "window-consume-or-expel-right"
+"Mod+H" = "window-cycle-primary-extent"
+"Mod+Shift+H" = { action = "window-toggle-maximize", repeat = false }
+"Mod+P" = { action = "column-toggle-tabbed", repeat = false }
+
+# Focus: arrow keys + IJKL (left/right cross to the next monitor at the edge)
+"Mod+Left" = "window-focus-or-output-left"
+"Mod+Right" = "window-focus-or-output-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+J" = "window-focus-or-output-left"
+"Mod+L" = "window-focus-or-output-right"
+"Mod+I" = "window-focus-up"
+"Mod+K" = "window-focus-down"
+
+# Move: Shift + arrow keys / IJKL (left/right cross to the next monitor at the edge)
+"Mod+Shift+Left" = "window-move-or-output-left"
+"Mod+Shift+Right" = "window-move-or-output-right"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+J" = "window-move-or-output-left"
+"Mod+Shift+L" = "window-move-or-output-right"
+"Mod+Shift+I" = "window-move-up"
+"Mod+Shift+K" = "window-move-down"
+
+# Monitors: Ctrl to jump directly, Ctrl+Shift to send the column
+"Mod+Ctrl+Left" = "output-focus-left"
+"Mod+Ctrl+Right" = "output-focus-right"
+"Mod+Ctrl+J" = "output-focus-left"
+"Mod+Ctrl+L" = "output-focus-right"
+"Mod+Ctrl+Shift+Left" = "column-move-to-output-left"
+"Mod+Ctrl+Shift+Right" = "column-move-to-output-right"
+"Mod+Ctrl+Shift+J" = "column-move-to-output-left"
+"Mod+Ctrl+Shift+L" = "column-move-to-output-right"
+
+# First / last column
+"Mod+Home" = "column-focus-first"
+"Mod+End" = "column-focus-last"
+"Mod+Shift+Home" = "column-move-to-first"
+"Mod+Shift+End" = "column-move-to-last"
+
+# Workspaces 1..10: digit + AZERTY keysym, plus SHIFT to move active window
+"Mod+1" = "workspace-switch 1"
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+ampersand" = "workspace-switch 1"
+"Mod+Shift+ampersand" = "window-move-to-workspace 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+eacute" = "workspace-switch 2"
+"Mod+Shift+eacute" = "window-move-to-workspace 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+quotedbl" = "workspace-switch 3"
+"Mod+Shift+quotedbl" = "window-move-to-workspace 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+apostrophe" = "workspace-switch 4"
+"Mod+Shift+apostrophe" = "window-move-to-workspace 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+parenleft" = "workspace-switch 5"
+"Mod+Shift+parenleft" = "window-move-to-workspace 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+minus" = "workspace-switch 6"
+"Mod+Shift+minus" = "window-move-to-workspace 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+"Mod+egrave" = "workspace-switch 7"
+"Mod+Shift+egrave" = "window-move-to-workspace 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+Shift+8" = "window-move-to-workspace 8"
+"Mod+underscore" = "workspace-switch 8"
+"Mod+Shift+underscore" = "window-move-to-workspace 8"
+"Mod+9" = "workspace-switch 9"
+"Mod+Shift+9" = "window-move-to-workspace 9"
+"Mod+ccedilla" = "workspace-switch 9"
+"Mod+Shift+ccedilla" = "window-move-to-workspace 9"
+"Mod+0" = "workspace-switch 10"
+"Mod+Shift+0" = "window-move-to-workspace 10"
+"Mod+agrave" = "workspace-switch 10"
+"Mod+Shift+agrave" = "window-move-to-workspace 10"
+
+# Mouse scroll between workspaces
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+
+# Noctalia IPC
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+T" = { action = "spawn noctalia msg theme-mode-toggle", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser", repeat = false }
+"Mod+Escape" = { action = "spawn noctalia msg session lock", repeat = false }
+"Mod+R" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", allow_when_locked = true, repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-fullscreen pick", repeat = false }
+
+# Volume / brightness keys
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Media keys
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true, repeat = false }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true, repeat = false }

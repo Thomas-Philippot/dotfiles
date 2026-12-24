@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **OS** | [Fedora Linux](https://fedoraproject.org) |
-| **Compositor** | [Hyprland](https://hypr.land) or [niri](https://github.com/niri-wm/niri) |
+| **Compositor** | [Hyprland](https://hypr.land), [niri](https://github.com/niri-wm/niri) or [Umbriel](https://docs.noctalia.dev/umbriel/) |
 | **Desktop shell** | [Noctalia](https://noctalia.dev) |
 | **Terminal** | [kitty](https://sw.kovidgoyal.net/kitty/) |
 | **Shell** | ZSH + [oh-my-zsh](https://ohmyz.sh/) |
@@ -21,7 +21,7 @@
 
 ### Requirements
 
-- [Hyprland](https://hypr.land) v0.55+ and/or [niri](https://github.com/niri-wm/niri) v26.04+
+- [Hyprland](https://hypr.land) v0.55+, [niri](https://github.com/niri-wm/niri) v26.04+ and/or [Umbriel](https://docs.noctalia.dev/umbriel/) (nightly)
 - [Noctalia](https://noctalia.dev)
 - [GNU Stow](https://www.gnu.org/software/stow/)
 - [Git](https://git-scm.com)
@@ -69,7 +69,7 @@ Everything is now symlinked into `$HOME`.
 | <kbd>SUPER</kbd> + <kbd>SHIFT</kbd> + <kbd>1</kbd>…<kbd>0</kbd> | Move window to workspace |
 | <kbd>SUPER</kbd> + <kbd>M</kbd> | Exit compositor |
 
-### niri only
+### niri & Umbriel
 
 | Keys | Action |
 |---|---|
