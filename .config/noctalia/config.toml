@@ -21,7 +21,7 @@ order = [ "default", "niri" ]
         padding = 6.0
 
     [bar.niri]
-    center = [ "widget_4", "widget" ]
+    center = [ "widget_4" ]
     enabled = true
     end = [ "audio_visualizer" ]
     margin_ends = 0
@@ -30,6 +30,18 @@ order = [ "default", "niri" ]
     radius_top_left = 0
     start = [ "workspaces", "status_2", "clipboard" ]
     widget_spacing = 10
+
+[[control_center.shortcuts]]
+type = "wifi"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[[control_center.shortcuts]]
+type = "power_profile"
 
 [hooks]
 started = "[ -n \"$HYPRLAND_INSTANCE_SIGNATURE\" ] && g=hyprland || g=niri; noctalia msg config-set widget.control-center.glyph \"\\\"$g\\\"\""
@@ -57,6 +69,12 @@ panel_open_near_click = true
 [plugin_settings."noctalia/screen_recorder"]
 video_source = "focused"
 
+[plugin_settings."noctalia/wallhaven"]
+browser_open_near_click = true
+
+[plugin_settings."thepunkoff/pomodoro"]
+use-bundled-alarm-sound = true
+
 [plugin_settings."tordex/system-updater"]
 enable_gearlever = false
 enable_xbps = false
@@ -70,22 +88,15 @@ enabled = [
     "thepunkoff/pomodoro",
     "dotnetrob/cat",
     "tordex/system-updater",
-    "baizhu/paged-todo",
-    "tphilippot/git_companion"
+    "baizhu/paged-todo"
 ]
-
-    [[plugins.source]]
-    kind = "git"
-    name = "official"
-
-    [[plugins.source]]
-    kind = "git"
-    name = "community"
 
 [shell]
 app_icon_color = "tertiary"
 avatar_path = "/var/lib/AccountsService/icons/avatar.png"
+password_style = "random"
 polkit_agent = true
+telemetry_enabled = false
 
     [shell.launcher]
     categories = false
@@ -96,7 +107,7 @@ polkit_agent = true
 
     [shell.screenshot]
     annotate = true
-    directory = "~/Pictures/screenshots"
+    directory = "~/Pictures/Screenshots"
 
 [theme]
 community_palette = "Catppuccin Mocha Blue"
@@ -106,12 +117,13 @@ source = "community"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kitty", "luciole", "niri", "qt" ]
-    community_ids = [ "claude-code", "discord", "neovim", "obsidian", "zed", "fastfetch", "bat", "fzf", "herdr", "herdr-app" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kitty", "luciole", "niri", "qt", "umbriel" ]
+    community_ids = [ "claude-code", "discord", "neovim", "obsidian", "zed", "fastfetch", "bat", "fzf", "herdr", "herdr-app", "sone", "zen-browser", "telegram", "zathura", "lazydocker", "lazygit" ]
 
 [wallpaper]
-directory_dark = "~/Pictures/backgrounds/dark"
-directory_light = "~/Pictures/backgrounds/light"
+directory = "~/Pictures/Wallpapers"
+directory_dark = "~/Pictures/Wallpapers/Dark"
+directory_light = "~/Pictures/Wallpapers/Light"
 
 [widget.audio_visualizer]
 color_2 = "secondary"
@@ -121,8 +133,10 @@ width = 80
 quota_window = "session"
 show_glyph = false
 type = "felipeartur/ai-usagebar:bar"
+visualization = "none"
 
 [widget.battery]
+hide_when_full = true
 hide_when_plugged = true
 
 [widget.brightness]
@@ -139,7 +153,9 @@ timezone = "Europe/Paris"
 glyph = "niri"
 
 [widget.media]
+art_size = 17.0
 hide_when_no_media = true
+title_scroll = "on_hover"
 
 [widget.network]
 show_label = false
@@ -155,9 +171,6 @@ drawer = true
 
 [widget.volume]
 show_label = false
-
-[widget.widget]
-type = "tphilippot/git_companion:widget"
 
 [widget.widget_4]
 type = "thepunkoff/pomodoro:widget"
